@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 <!-- Animated Header -->
@@ -154,7 +156,7 @@ docker compose down
 ```bash
 typist          # Launch terminal UI
 typist --web    # Launch web UI on random free port
-typist --help   # Show all options
+typist --version # Show version, commit, and build info
 ```
 
 ---
